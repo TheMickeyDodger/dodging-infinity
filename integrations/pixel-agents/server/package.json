@@ -9,7 +9,7 @@
     "@types/ws": "^8.18.1",
     "allure-vitest": "^3.9.0",
     "vitest": "^4.1.11",
-    "ws": "^8.18.0"
+    "ws": "^8.23.2"
   },
   "dependencies": {
     "@fastify/cors": "^11.2.0",
